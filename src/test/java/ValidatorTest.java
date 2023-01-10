@@ -1,9 +1,5 @@
-package test;
-
-import main.Exceptions.InvalidTimeFormat;
-import main.Exceptions.UnknownZoneException;
-import main.Validator;
-import org.junit.jupiter.api.AfterEach;
+import Exceptions.InvalidTimeFormat;
+import Exceptions.UnknownZoneException;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;

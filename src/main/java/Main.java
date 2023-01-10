@@ -1,13 +1,11 @@
-package main;
-
-import main.Exceptions.InvalidTimeFormat;
-import main.Exceptions.UnknownZoneException;
+import Exceptions.InvalidTimeFormat;
+import Exceptions.UnknownZoneException;
 
 import java.text.ParseException;
 import java.util.*;
 
 public class Main {
-    public static void main(String[] args) throws InvalidTimeFormat, UnknownZoneException, ParseException {
+    public static void main(String[] args) throws ParseException, UnknownZoneException, InvalidTimeFormat {
 
         Map<String, TimeZone> zonesByName = new HashMap<>();
         zonesByName.put("GMT", new TimeZone("GMT", 0));

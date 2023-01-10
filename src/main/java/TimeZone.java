@@ -1,5 +1,3 @@
-package main;
-
 public class TimeZone {
     final String name;
     final int timeCoordinate;

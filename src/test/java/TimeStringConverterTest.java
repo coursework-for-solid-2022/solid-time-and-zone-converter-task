@@ -1,9 +1,5 @@
-package test;
-
-import main.Exceptions.InvalidTimeFormat;
-import main.Exceptions.UnknownZoneException;
-import main.TimeStringConverter;
-import main.TimeZone;
+import Exceptions.InvalidTimeFormat;
+import Exceptions.UnknownZoneException;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
