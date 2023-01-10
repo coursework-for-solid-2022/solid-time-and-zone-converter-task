@@ -1,18 +1,19 @@
-import Exceptions.InvalidTimeFormat;
-import Exceptions.UnknownZoneException;
+package main;
 
-import java.sql.Time;
+import main.Exceptions.InvalidTimeFormat;
+import main.Exceptions.UnknownZoneException;
+
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.Calendar;
 import java.util.Map;
 
-public class TimeZoneConverter {
+public class TimeStringConverter {
 
     private final Validator inputValidator;
     private final Map<String, TimeZone> availableZones;
 
-    TimeZoneConverter(Map<String, TimeZone> availableZones) {
+    public TimeStringConverter(Map<String, TimeZone> availableZones) {
         this.inputValidator = new Validator(availableZones.keySet());
         this.availableZones = availableZones;
     }

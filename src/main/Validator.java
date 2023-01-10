@@ -1,5 +1,7 @@
-import Exceptions.InvalidTimeFormat;
-import Exceptions.UnknownZoneException;
+package main;
+
+import main.Exceptions.InvalidTimeFormat;
+import main.Exceptions.UnknownZoneException;
 
 import java.text.MessageFormat;
 import java.util.HashSet;
