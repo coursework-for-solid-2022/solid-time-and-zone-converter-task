@@ -9,7 +9,7 @@ import java.util.TimeZone;
 public class GMTtoPSTConversion implements TimeZoneConversion {
 
     @Override
-    public String conversion(LocalTime dateToConvert) {
+    public String convert(LocalTime dateToConvert) {
         dateFormat.setTimeZone(TimeZone.getTimeZone("PST"));
         return dateFormat.format(Date.from(dateToConvert
                 .atDate(LocalDate.now())

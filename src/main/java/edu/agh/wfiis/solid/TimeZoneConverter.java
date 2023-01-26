@@ -9,7 +9,7 @@ public class TimeZoneConverter {
         "GMT", new PSTtoGMTConversion()
     );
 
-    public String convert(TimeZoneParameters timeZoneParameters) {
-        return timeZoneConversions.get(timeZoneParameters.getTimeZoneTo().getID()).conversion(timeZoneParameters.getTime());
+    public String convert(ZoneConversionInput zoneConversionInput) {
+        return timeZoneConversions.get(zoneConversionInput.getTimeZoneTo().getID()).convert(zoneConversionInput.getTime());
     }
 }

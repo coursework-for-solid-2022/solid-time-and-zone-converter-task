@@ -5,7 +5,7 @@ import java.time.format.DateTimeParseException;
 import java.util.Arrays;
 import java.util.List;
 
-public class ArgumentValidator {
+public class ConversionInputValidator {
     private List<String> availableTimezones = Arrays.asList("GMT", "PST");
 
     public void validate(String... args) {

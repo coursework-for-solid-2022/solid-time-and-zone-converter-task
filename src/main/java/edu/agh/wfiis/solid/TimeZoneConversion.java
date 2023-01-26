@@ -5,5 +5,5 @@ import java.time.LocalTime;
 
 public interface TimeZoneConversion {
     SimpleDateFormat dateFormat = new SimpleDateFormat("HH:mm:ss");
-    String conversion(LocalTime dateToConvert);
+    String convert(LocalTime dateToConvert);
 }
